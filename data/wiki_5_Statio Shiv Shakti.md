@@ -1,0 +1,3 @@
+# Statio Shiv Shakti
+
+Shiv Shakti Point is the landing site of Chandrayaan-3, the third lunar mission of ISRO. The mission's lander Vikram and rover Pragyan landed 600 km from the south pole of the Moon on 23 August 2023. The landing site was named on 26 August 2023 at the ISTRAC headquarters in Bengaluru, after India became the fourth nation to make a successful soft landing on the Moon and also becoming the first country that landed on the lunar south pole. Statio Shiv Shakti is located at the coordinates 69.373°S 32.319°E and lies between the lunar craters Manzinus C and Simpelius N. It has been proposed that the upcoming sample-return mission Chandrayaan-4 also land near the point.

@@ -1,0 +1,3 @@
+# Laughter Through Tears
+
+Laughter Through Tears is an album released by London, England-based experimental band Oi Va Voi. Some of the tracks on the album were originally on the band's debut, Digital Folklore, one example is the Hungarian folk song "A Csitári" whose vocals were performed by a male singer in the older album, and by Judit Németh in Laughter Through Tears. The album includes a remix of "7 Brothers" as a hidden track, it is found after the 3 minutes and 7 seconds of silence after "Pagamenska".

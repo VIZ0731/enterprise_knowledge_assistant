@@ -1,0 +1,3 @@
+# Rajchandrapur railway station
+
+Rajchandrapur railway station is a station of Eastern Railway. It is 17 km away from Sealdah and 5 km from Dankuni Junction on the Sealdah–Dankuni line of Eastern Railway. It is a part of the Kolkata Suburban Railway system. Dankuni and Bardhaman local train connects this place to Sealdah Station and other stations of the Sealdah main line. It is an important railway station between Dum Dum and Dankuni railway stations.

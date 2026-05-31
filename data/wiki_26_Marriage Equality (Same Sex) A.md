@@ -1,0 +1,3 @@
+# Marriage Equality (Same Sex) Act 2013
+
+The Marriage Equality Act 2013 was an act of parliament of the Australian Capital Territory Legislative Assembly that was intended to legalise same-sex marriage in the ACT. It was first presented to the ACT Legislative Assembly on 19 September 2013 by the ACT Attorney-General, Simon Corbell. The law intended to build on the existing recognition of same-sex unions in the Australian Capital Territory, which included recognition of de facto partners, civil partnerships and same-sex-only civil unions. The Act was passed in the Legislative Assembly on 22 October 2013. It came into operation on 7 November although wedding ceremonies under the provisions of the Act did not occur until 7 December 2013.
